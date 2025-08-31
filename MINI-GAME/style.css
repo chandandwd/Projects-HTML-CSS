@@ -1,0 +1,57 @@
+*{
+    margin:0%;
+    padding: 0%;
+    box-sizing: border-box;
+
+}
+html,body{
+    background:rgb(205, 205, 128);
+    height: 100%;
+    width: 100%;
+    display: flex;
+     align-items: center;
+    justify-content: center;
+   
+}
+#main{
+    height: 50%;
+    width: 50%;
+   display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgb(232, 180, 180);
+}
+.Shapes{
+    height: 100px;
+    width: 100px;
+    border: 1px black solid;
+    display: flex;
+    margin-top: 10px;
+    margin-left: 10px;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(91, 87, 87);
+}
+#circle{
+    border-radius: 50%;
+
+}
+#diamond{
+    height: 88px;
+    width: 88px;
+    rotate: 45deg;
+    margin-top: 30px;
+    translate: 10px;
+}
+#diamond:hover{
+    background: red;
+}
+#circle:hover{
+    background-color: aqua;
+}
+#square:hover{
+    background-color: palevioletred;
+}
+#h{
+    rotate: -45deg;
+}
