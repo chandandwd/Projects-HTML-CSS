@@ -8,18 +8,18 @@ html,body{
     background:rgb(205, 205, 128);
     height: 100%;
     width: 100%;
-    display: flex;
-     align-items: center;
-    justify-content: center;
-   
+   justify-content: center;
+   align-items: center;
+   display: flex;
 }
 #main{
     height: 50%;
     width: 50%;
-   display: flex;
-    align-items: center;
+    background: rgb(137, 9, 9);
     justify-content: center;
-    background: rgb(232, 180, 180);
+   align-items: center;
+   display: flex;
+
 }
 .Shapes{
     height: 100px;
